@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.jpg -text
+*.png -text
+cameras/*.blend -text
+models/*.blend -text filter=lfs diff=lfs merge=lfs
+models/*.blend.[0-9][0-9][0-9] -text filter=lfs diff=lfs merge=lfs
